@@ -1,0 +1,14 @@
+{
+  "devices": [
+    {
+      "vendor_id": 1256,
+      "product_id": 28705,
+      "mappings": [
+        {
+          "from": "caps_lock",
+          "to": "escape"
+        }
+      ]
+    }
+  ]
+}
